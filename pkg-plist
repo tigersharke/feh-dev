@@ -8,8 +8,8 @@ share/applications/feh.desktop
 %%DOCSDIR%%/examples/find-lowres
 %%DOCSDIR%%/examples/keys
 %%DOCSDIR%%/examples/themes
-%%DATADIR%%/fonts/NotoSans-Medium.ttf
-%%DATADIR%%/fonts/yudit.ttf
+%%FONTS%%%%DATADIR%%/fonts/NotoSans-Medium.ttf
+%%FONTS%%%%DATADIR%%/fonts/yudit.ttf
 %%DATADIR%%/images/feh.png
 %%DATADIR%%/images/feh.svg
 %%DATADIR%%/images/menubg_default.png
